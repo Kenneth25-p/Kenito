@@ -1,0 +1,5 @@
+print("hola mundo")
+type(42)
+len("python")
+sum([1,2,3,])
+input("ingrese su nombre:")

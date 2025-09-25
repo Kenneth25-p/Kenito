@@ -1,0 +1,3 @@
+frutas = ["sandía", "cereza", "limón",]
+
+print(frutas)

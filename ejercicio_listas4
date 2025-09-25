@@ -1,0 +1,12 @@
+listadefrutas = ["banana", "cherry", "lemon", "watermelon"]
+
+primer_elemento = listadefrutas[0]
+
+listadefrutas.append("kiwi")
+
+listadefrutas.insert(2, "pera")
+
+listadefrutas.remove("kiwi")
+
+print(listadefrutas)
+
